@@ -28,9 +28,9 @@ Uses NLP to identify repeated issues, sentiment, escalation risk, and support bo
 
 ## Tools & Skills
 
-Python • SQL • Excel • Power BI • Product Analytics • AI Workflows • APIs • Automation • Prompt Engineering
+SQL • Microsoft Office • Power BI • Product Analytics • AI Workflows • APIs • Automation • Prompt Engineering
 
 ## Connect
 
-LinkedIn: [Add your LinkedIn URL]
+LinkedIn: [https://www.linkedin.com/in/hustlerajaa/]
 Email: vivekgamnani@policybazaar.com# vivekgamnani
